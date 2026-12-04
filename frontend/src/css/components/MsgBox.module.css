@@ -1,0 +1,68 @@
+.container {
+  z-index: 100;
+  position: fixed;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100vh;
+
+  background: rgba(0, 0, 0, 0.6);
+}
+
+/* BOX */
+.box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  border-radius: 16px;
+  gap: 10px;
+  width: 90%;
+
+  background-color: white;
+}
+
+.XContainer {
+  display: flex;
+  justify-content: end;
+  align-items: center;
+  width: 100%;
+}
+
+.XContainer button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: transparent;
+  border: none;
+}
+
+/* CHILDREN OF BOX */
+.box img {
+  width: 100px;
+  height: 100px;
+  margin: 20px;
+  margin-top: 0;
+  margin-bottom: 25px;
+}
+
+.box h2, .box p {
+  text-align: center;
+}
+
+.box p { 
+  color: rgba(0, 0, 0, 0.6); 
+  margin-bottom: 10px;
+}
+
+.box .submitBtn {
+  width: 100%;
+  height: 34px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+
+  background-color: #00910d;
+  color: white;
+}

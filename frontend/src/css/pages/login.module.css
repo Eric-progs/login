@@ -1,0 +1,101 @@
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  width: 100%;
+  height: 100vh;
+  background: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTA_7hqYN3bHjc6SGe-_pIqngPFlNrbeBU7ALJLyYwZ8KQegHIMzxWrAA3f&s=10") no-repeat;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+/* FORM */
+.container form {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 90%;
+  max-width: 400px;
+
+  padding: 20px;
+  gap: 16px;
+  border-radius: 16px;
+  background-color: white;
+}
+
+/* INPUT FIELD */
+.container form .inputField {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 2px;
+
+  position: relative;
+}
+
+.container form .forgotPass {
+  display: flex;
+  justify-content: end;
+  width: 100%;
+
+  position: relative;
+  bottom: 14px;
+}
+
+/* INPUTS */
+.container .inputField input {
+  height: 36px;
+  border-radius: 8px;
+  border: none;
+  outline: 1px solid rgba(0, 0, 0, 0);
+  padding: 8px 12px;
+
+  background-color: rgba(0, 0, 0, 0.06);
+  transition: outline 0.4s ease-in-out;
+}
+
+.container .inputField input:focus {
+  outline: 1px solid #00cd17;
+}
+
+/* BUTTON */
+.container form button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 34px;
+  border-radius: 8px;
+  border: none;
+
+  background-color: #00910d;
+  color: white;
+  font-weight: bold;
+}
+
+.container form button.activate {
+  background-color: rgba(0, 0, 0, 0.06);
+  color: gray;
+  gap: 4px;
+}
+
+/*.LOADING SPINNER BUTTON */
+.container form button .loadingSpinner {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border-top: 2.5px solid rgba(0, 0, 0, 0);
+  border-right: 2.5px solid gray;
+  border-bottom: 2.5px solid gray;
+  border-left: 2.5px solid gray;
+  animation: toRotate linear 1s infinite;
+}
+
+@keyframes toRotate {
+  to {
+    transform: rotate(-360deg);
+  }
+}
